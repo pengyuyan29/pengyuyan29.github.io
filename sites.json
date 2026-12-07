@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:55:22Z",
+  "updated_at": "2026-12-07T08:42:16Z",
   "sites": [
     {
       "repo": "健康监控",
@@ -20,6 +20,23 @@
       "pushed_at": null,
       "status": "custom",
       "cat": "collect"
+    },
+    {
+      "repo": "grade-manager",
+      "owner": "pengyuyan29",
+      "url": "https://pengyuyan29.github.io/grade-manager/",
+      "description": "成绩管理系统 & 成绩册 Android 客户端：纯无色高透液态玻璃 UI、文理科多维分析、炫彩成就殿堂与 GitHub 自动更新",
+      "language": "HTML",
+      "topics": [
+        "android",
+        "education",
+        "grade-management",
+        "jetpack-compose",
+        "nodejs",
+        "self-hosted"
+      ],
+      "pushed_at": "2026-12-06T11:25:43Z",
+      "status": "online"
     },
     {
       "repo": "qingqian.github.io",
