@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T06:53:54Z",
+  "updated_at": "2026-12-23T06:21:19Z",
   "sites": [
     {
       "repo": "健康监控",
@@ -20,6 +20,16 @@
       "pushed_at": null,
       "status": "custom",
       "cat": "collect"
+    },
+    {
+      "repo": "gradebook-personal",
+      "owner": "pengyuyan29",
+      "url": "https://pengyuyan29.github.io/gradebook-personal/",
+      "description": "成绩册 · 个人版（独立单机 Android 客户端）：高透液态玻璃双端 UI、四大查分平台同步、Excel/CSV 全班成绩单离线导入、考试/学年回顾与 69 枚成就",
+      "language": "Kotlin",
+      "topics": [],
+      "pushed_at": "2026-12-22T13:46:59Z",
+      "status": "online"
     },
     {
       "repo": "grade-manager",
